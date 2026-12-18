@@ -1,0 +1,11 @@
+{
+  "name": "hollow-bell",
+  "private": true,
+  "type": "module",
+  "description": "HOLLOW BELL: a two-ended card duel against the Bellkeeper.",
+  "scripts": {
+    "serve": "node serve.ts",
+    "verify": "node tools/verify.mjs",
+    "shots": "node tools/shoot.mjs"
+  }
+}

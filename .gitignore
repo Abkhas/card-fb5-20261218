@@ -1,0 +1,5 @@
+out/
+kit.tar.gz
+*.tar.gz
+node_modules/
+judge-sheet*.png
